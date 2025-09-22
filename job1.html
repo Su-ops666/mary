@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人网站</title>
+  <style>
+    body {
+      background-color: #e6f7ff; /* 更浅的蓝色背景 */
+      font-family: "宋体";
+      color: black;
+      font-weight: bold;
+      margin: 0;
+      padding: 20px; /* 增加页面内边距 */
+      font-size: 1.2em; /* 整体字体稍大 */
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    nav {
+      width: 100%;
+      background-color: rgba(255,255,255,0.3);
+      padding: 15px 0;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+      border-radius: 10px;
+    }
+
+    nav a {
+      color: black;
+      text-decoration: none;
+      font-size: 1.1em;
+      padding: 8px 15px;
+      transition: all 0.3s;
+    }
+
+    nav a:hover {
+      background-color: white;
+      border-radius: 5px;
+    }
+
+    .main-container {
+      width: 90%; /* 主体占大部分空间 */
+      margin: 0 auto;
+      background-color: rgba(255,255,255,0.5);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .photo {
+      width: 30%; /* 调整照片区域比例 */
+      min-width: 200px;
+      aspect-ratio: 3/4; /* 保持照片比例 */
+      border: 2px solid white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: white;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      margin-right: 20px;
+    }
+
+    .info {
+      width: 65%; /* 调整信息区域比例 */
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>欢迎来到我的个人网站</h1>
+  
+  <nav>
+    <a href="#">首页</a>
+    <a href="#">教育经历</a>
+    <a href="#">擅长技能</a>
+    <a href="#">实践经历</a>
+    <a href="#">职位</a>
+    <a href="#">兴趣爱好</a>
+    <a href="#">留言板</a>
+  </nav>
+  
+  <div class="main-container">
+    <div class="container">
+      <div class="photo">
+        照片区域
+      </div>
+      <div class="info">
+        <p>姓名：苏同学</p>
+        <p>性别：女</p>
+        <p>年龄：19</p>
+        <p>学校：XXXX</p>
+        <p>家乡：山东省</p>
+        <p>个签：平安喜乐，万事顺遂！</p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
